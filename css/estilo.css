@@ -1,0 +1,128 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(247, 234, 247);
+}
+
+h1{
+    text-align: center;
+    font-size: 3rem;
+}
+
+header{
+    display: flex;
+    flex-flow: row wrap;
+    /* border: 1px solid red; */
+    width: 90%;
+    margin: auto;
+    align-items: center;
+}
+
+input{
+    height: 120px;
+    font-size: 2rem;
+    width: 80%;
+    padding-left: 10%;
+}
+
+button.add{
+    width: 20%;
+    cursor: pointer;
+    background: linear-gradient(rgb(245, 141, 245), rgb(51, 50, 50));
+    color: white;
+    font-weight: bold;
+    border: none;
+    height: 120px;
+    font-size:25px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+button:hover{
+    background: rgb(231, 119, 231);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: auto auto;
+    /* border: 1px solid red; */
+    padding-top: 40px;
+}
+
+.item{
+    display: flex;
+    flex: row wrap;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    height: 80px;
+    width: 100%;
+    box-shadow: 0 0 20px rgb(238, 156, 238);
+    margin-bottom: 2%;
+    cursor: pointer;
+}
+
+.itemIcone{
+    flex: 20%;
+    /* border: 1px solid red; */
+    text-align: center;
+    font-size: 2rem;
+
+}
+
+.itemNome{
+    flex: 60%;
+    /* border: 1px solid rgb(68, 12, 12); */
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+.itemBotao{
+    flex: 20%;
+    border: 1px solid rgb(212, 3, 55);
+    
+}
+
+.Delete{
+    background: linear-gradient(red, rgb(82, 65, 65));
+    color: white;
+    border: none;
+    padding: 10px;
+    height: 80px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.Delete:hover{
+    background: rgb(247, 2, 2);
+}
+
+.itemClicado{
+     display: flex;
+    flex: row wrap;
+    justify-content: center;
+    align-items: center;
+    background: rgb(217, 245, 219);
+    height: 80px;
+    width: 100%;
+    box-shadow: 0 0 20px rgb(214, 191, 214);
+    margin-bottom: 2%;
+
+}
+
+.fa-circle-check{
+    color: green;
+}
+  
+.itemClicado .itemNome{
+    text-decoration: line-through;
+    color: grey;
+}
